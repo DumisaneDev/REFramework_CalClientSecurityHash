@@ -1,0 +1,6 @@
+{
+  "Name": "REFramework_CalClientSecurityHash",
+  "ProjectType": "Process",
+  "Description": "Generate the Security Hash for each Client based on \r\ntheir personal information.",
+  "MainFile": "Main.xaml"
+}

@@ -1,0 +1,87 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "Get Credential",
+      "activityId": "GetRobotCredential_3",
+      "resource": "asset",
+      "key": "REFramework_Security_Hash_Process.ACME_Credentials",
+      "id": "assetREFramework_Security_Hash_Process.ACME_CredentialsREFramework_Security_Hash_ProcessFalseACME_CredentialsFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "REFramework_Security_Hash_Process",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "ACME_Credentials",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Get Asset",
+      "activityId": "GetRobotAsset_4",
+      "resource": "asset",
+      "key": "REFramework_Security_Hash_Process.ACME_URL",
+      "id": "assetREFramework_Security_Hash_Process.ACME_URLREFramework_Security_Hash_ProcessFalseACME_URLFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "REFramework_Security_Hash_Process",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "ACME_URL",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Add Queue Item",
+      "activityId": "AddQueueItem_1",
+      "resource": "queue",
+      "key": "REFramework_Security_Hash_Process.WI5_Pending_Work_Items",
+      "id": "queueREFramework_Security_Hash_Process.WI5_Pending_Work_ItemsREFramework_Security_Hash_ProcessFalseWI5_Pending_Work_ItemsFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "REFramework_Security_Hash_Process",
+          "isExpression": false,
+          "displayName": "Folder Path"
+        },
+        "name": {
+          "defaultValue": "WI5_Pending_Work_Items",
+          "isExpression": false,
+          "displayName": "Queue name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "Get Asset",
+      "activityId": "GetRobotAsset_1",
+      "resource": "asset",
+      "key": "REFramework_Security_Hash_Process.SHA Website",
+      "id": "assetREFramework_Security_Hash_Process.SHA WebsiteREFramework_Security_Hash_ProcessFalseSHA WebsiteFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "REFramework_Security_Hash_Process",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "SHA Website",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}
